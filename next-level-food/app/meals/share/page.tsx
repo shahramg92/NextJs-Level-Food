@@ -1,9 +1,7 @@
-export default function Home() {
+export default function ShareMealPage() {
   return (
-    <main>
       <h1 style={{ color: 'white', textAlign: 'center' }}>
-        Time to get started!
+        Share Meal Page
       </h1>
-    </main>
   );
 }
